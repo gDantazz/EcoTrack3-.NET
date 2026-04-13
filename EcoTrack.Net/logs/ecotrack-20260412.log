@@ -1,0 +1,20 @@
+[2026-04-12 18:43:12.376 -03:00] [INF] [] [1] EcoTrack API started successfully.
+[2026-04-12 18:43:38.431 -03:00] [INF] [] [14] HTTP GET /swagger/index.html responded 200 in 45.2516ms
+[2026-04-12 18:43:38.603 -03:00] [INF] [] [8] HTTP GET /swagger/favicon-32x32.png responded 200 in 4.0176ms
+[2026-04-12 18:43:38.659 -03:00] [INF] [] [12] HTTP GET /swagger/v1/swagger.json responded 200 in 69.8944ms
+[2026-04-12 18:45:46.846 -03:00] [INF] [] [8] HTTP GET /api/Products responded 200 in 447.3375ms
+[2026-04-12 18:46:04.834 -03:00] [INF] [] [16] HTTP GET /metrics responded 404 in 0.7820ms
+[2026-04-12 18:46:23.173 -03:00] [INF] [] [12] HTTP GET /health responded 200 in 586.7131ms
+[2026-04-12 18:46:28.057 -03:00] [INF] [] [18] HTTP GET /health responded 200 in 378.9735ms
+[2026-04-12 18:46:29.017 -03:00] [INF] [] [18] HTTP GET /health responded 200 in 401.5175ms
+[2026-04-12 18:46:30.004 -03:00] [INF] [] [18] HTTP GET /health responded 200 in 374.2613ms
+[2026-04-12 18:46:30.977 -03:00] [INF] [] [19] HTTP GET /health responded 200 in 375.9330ms
+[2026-04-12 18:46:31.766 -03:00] [INF] [] [19] HTTP GET /health responded 200 in 372.8981ms
+[2026-04-12 18:46:32.398 -03:00] [INF] [] [16] HTTP GET /health responded 200 in 382.7107ms
+[2026-04-12 18:46:33.003 -03:00] [INF] [] [18] HTTP GET /health responded 200 in 420.4481ms
+[2026-04-12 18:46:39.222 -03:00] [INF] [] [12] HTTP GET /health/details responded 200 in 376.9178ms
+[2026-04-12 18:46:44.096 -03:00] [INF] [] [18] HTTP GET /health/details responded 200 in 382.8180ms
+[2026-04-12 18:47:05.927 -03:00] [INF] [] [16] HTTP GET /api/metrics responded 200 in 13.7707ms
+[2026-04-12 18:47:22.889 -03:00] [INF] [] [23] HTTP GET /api/metrics responded 200 in 0.4558ms
+[2026-04-12 18:47:24.889 -03:00] [INF] [] [16] HTTP GET /api/metrics responded 200 in 0.3354ms
+[2026-04-12 18:47:25.711 -03:00] [INF] [] [12] HTTP GET /api/metrics responded 200 in 0.3405ms
